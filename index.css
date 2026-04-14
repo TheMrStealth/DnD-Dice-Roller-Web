@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    /* white-space: pre; */
+}
+h1 {
+    text-align: center;
+    font-size: 3vw;
+}
+h2 {
+    text-align: center;
+    font-size: 2vw;
+    margin: 0;
+    padding-bottom: 2vh;
+}
+.main {
+    border-style: solid;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.chooser {
+    border-style: solid;
+    border-color: pink;
+    width: 50%;
+    display: flex;
+    margin: auto;
+}
+select {
+    font-size: 1.5vw;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+}
+.type {
+    border-style: solid;
+    border-color: red;
+    width: 50%;
+    padding: 2vh;
+}
+.num {
+    border-style: solid;
+    border-color: blue;
+    width: 50%;
+    padding: 2vh;
+}
+button {
+    background-color: white;
+    font-size: 2vw;
+    display: block;
+    margin: 0 auto;
+}
+.results {
+    border-style: solid;
+    border-color: limegreen;
+}
